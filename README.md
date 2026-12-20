@@ -2,12 +2,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,30:200000,65:650000,100:ff0000&height=300&section=header&text=nEro&fontSize=120&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20WEB%20SECURITY%20%7C%20CTF&descSize=17&descAlignY=65" />
+<img width="100%" src="./assets/nero-hero.svg" alt="nEro — Full Stack Developer and Web Security" />
 
 <br/>
 
 <a href="https://github.com/AhmadAbuGith75">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=800&color=FF3030&center=true&vCenter=true&width=850&lines=Initializing+nEro+System...;Ahmad+Abu+Gaith+%7C+Software+Engineer;Full+Stack+Developer;Web+Security+Researcher;CTF+Player+%7C+Problem+Solver;Build.+Break.+Understand.+Repeat." alt="nEro Terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=800&color=FF3030&center=true&vCenter=true&width=850&lines=Initializing+nEro+System...;Ahmad+Abu+Ghaith+%7C+Software+Engineering+Student;Full+Stack+Developer;Web+Security+Researcher;CTF+Player+%7C+Problem+Solver;Build.+Break.+Understand.+Repeat." alt="nEro Terminal"/>
 </a>
 
 <br/>
@@ -46,7 +46,7 @@
 
 <!-- ==================== WHOAMI ==================== -->
 
-## `01 // WHOAMI`
+## 01 — WHOAMI
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:8b0000,100:050505&height=2"/>
 
@@ -54,8 +54,8 @@
 ┌──(nEro㉿Jordan)-[~]
 └─$ whoami
 
-    Name       : Ahmad Abu Gaith
-    Alias      : nEro
+    Name       : Ahmad Abu Ghaith
+    Alias      : nErO
     Location   : Jordan
     Education  : Software Engineering
     University : Al-Hussein Bin Talal University
@@ -87,7 +87,7 @@ My approach is simple: understand how things work, explore where they fail, and 
 
 <!-- ==================== TECH STACK ==================== -->
 
-## `02 // TECH STACK`
+## 02 — TECH STACK
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:8b0000,100:050505&height=2"/>
 
@@ -143,7 +143,7 @@ My approach is simple: understand how things work, explore where they fail, and 
 
 <!-- ==================== CYBERSECURITY ==================== -->
 
-## `03 // CYBERSECURITY`
+## 03 — CYBERSECURITY
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:8b0000,100:050505&height=2"/>
 
@@ -157,14 +157,17 @@ My approach is simple: understand how things work, explore where they fail, and 
 
 ### `> Security Domains`
 
-```text
-[01] Web Application Security
-[02] API Security
-[03] CTF Challenges
-[04] Reverse Engineering
-[05] Cryptography
+<div align="center">
+<img width="100%" src="./assets/security-matrix.svg" alt="Security domains: web application security, API security, CTF, reverse engineering, cryptography"/>
+</div>
 
-```
+| Domain | Focus |
+|:---|:---|
+| Web Application Security | Application logic and access control |
+| API Security | Authentication and authorization |
+| CTF Challenges | Web, crypto and reverse challenges |
+| Reverse Engineering | Binary analysis fundamentals |
+| Cryptography | Ciphers and cryptographic concepts |
 
 ### `> Research Interests`
 
@@ -199,7 +202,7 @@ My approach is simple: understand how things work, explore where they fail, and 
 
 <!-- ==================== PROJECTS ==================== -->
 
-## `04 // FEATURED PROJECTS`
+## 04 — FEATURED PROJECTS
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:8b0000,100:050505&height=2"/>
 
@@ -227,7 +230,7 @@ Explore my repositories covering Full Stack Development, Web Security, automatio
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
-## `05 // GITHUB ANALYTICS`
+## 05 — GITHUB ANALYTICS
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:8b0000,100:050505&height=2"/>
 
@@ -275,7 +278,7 @@ Explore my repositories covering Full Stack Development, Web Security, automatio
 
 <!-- ==================== CONTACT ==================== -->
 
-## `06 // CONNECT`
+## 06 — CONNECT
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:8b0000,100:050505&height=2"/>
 
@@ -287,7 +290,7 @@ Explore my repositories covering Full Stack Development, Web Security, automatio
 <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=ff3333"/>
 </a>
 
-<a href="https://x.com/0x13O__">
+<a href="https://x.com/nErO___11">
 <img src="https://img.shields.io/badge/X-0D0D0D?style=for-the-badge&logo=x&logoColor=ff3333"/>
 </a>
 
