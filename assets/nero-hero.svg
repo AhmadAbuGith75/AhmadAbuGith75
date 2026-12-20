@@ -15,8 +15,8 @@
 <g clip-path="url(#disc)" fill="none" stroke="#f56b80" opacity=".18" stroke-width="8"><path d="M700 100 Q810 160 955 100 M700 130 Q830 190 955 130 M700 175 Q830 225 955 170 M700 205 Q830 255 955 210"/></g>
 <path d="M665 215 Q750 244 916 169 Q978 140 984 120" fill="none" stroke="url(#ring)" stroke-width="9"/>
 <path d="M30 75 L185 35" stroke="#ff8d9f" stroke-width="2" opacity=".7"><animate attributeName="opacity" values="0;.8;0;0" dur="6s" repeatCount="indefinite"/></path>
-<g font-family="monospace" fill="#e3b6cc" font-size="13" letter-spacing="3"><text x="55" y="53">NERO / SPACE TERMINAL</text><text x="55" y="307">FULL STACK  /  WEB SECURITY  /  CTF</text></g>
-<text x="52" y="205" font-family="monospace" font-size="126" font-weight="bold" fill="#ff365c" opacity=".5" filter="url(#glow)">nEro</text>
+<g font-family="monospace" fill="#e3b6cc" font-size="13" letter-spacing="3"><text x="55" y="53">nErO / SPACE TERMINAL</text><text x="55" y="307">FULL STACK  /  WEB SECURITY  /  CTF</text></g>
+<text x="52" y="205" font-family="monospace" font-size="126" font-weight="bold" fill="#ff365c" opacity=".5" filter="url(#glow)">nErO</text>
 <text x="52" y="205" font-family="monospace" font-size="126" font-weight="bold" fill="#fff1f6">nErO</text>
 <path d="M55 231 H550" stroke="#f43f69" stroke-width="2"/>
 <text x="55" y="263" font-family="monospace" font-size="17" fill="#ff8aa6">BUILD. BREAK. UNDERSTAND. REPEAT.</text>
