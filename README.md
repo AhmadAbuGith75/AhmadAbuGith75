@@ -54,7 +54,7 @@
 ┌──(nEro㉿Jordan)-[~]
 └─$ whoami
 
-    Name       : Ahmad Abu Ghaith
+    Name       : Ahmad Abu Gaith
     Alias      : nErO
     Location   : Jordan
     Education  : Software Engineering
