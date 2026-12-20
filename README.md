@@ -108,6 +108,11 @@ I enjoy building systems, understanding how they work, discovering their weaknes
 
 ---
 
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/AhmadAbuGith75/AhmadAbuGith75/output/github-snake-dark.svg" />
+
+</div>
 ## Connect With Me
 
 <div align="center">
