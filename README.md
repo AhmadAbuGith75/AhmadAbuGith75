@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://github.com/AhmadAbuGith75">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=800&color=FF3030&center=true&vCenter=true&width=850&lines=Initializing+nEro+System...;Ahmad+Abu+Ghaith+%7C+Software+Engineering+Student;Full+Stack+Developer;Web+Security+Researcher;CTF+Player+%7C+Problem+Solver;Build.+Break.+Understand.+Repeat." alt="nEro Terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=800&color=FF3030&center=true&vCenter=true&width=850&lines=Initializing+nEro+System...;Ahmad+Abu+Ghaith+%7C+Software+Engineering+Student;Full+Stack+Developer;Web+Security+Researcher;CTF+Player+%7C+Problem+Solver;Build.+Break.+Understand.+Repeat." alt="nErO Terminal"/>
 </a>
 
 <br/>
