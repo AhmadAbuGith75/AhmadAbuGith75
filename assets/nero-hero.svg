@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050508"/><stop offset=".55" stop-color="#180408"/><stop offset="1" stop-color="#48080d"/></linearGradient>
+<linearGradient id="red"><stop stop-color="#5a0000"/><stop offset=".5" stop-color="#ff3449"/><stop offset="1" stop-color="#65000c"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ff3048" stroke-opacity=".12"/></pattern>
+<linearGradient id="scan" x2="0" y2="1"><stop stop-color="#ff3048" stop-opacity="0"/><stop offset=".8" stop-color="#ff3048" stop-opacity=".06"/><stop offset="1" stop-color="#ff3048" stop-opacity=".35"/></linearGradient>
+<clipPath id="clip"><rect width="1200" height="360" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect width="1200" height="360" fill="url(#grid)"/>
+<g fill="none" stroke="#e52b40" stroke-opacity=".42" stroke-width="2">
+<path d="M0 70H145L205 130H320 M0 100H115L175 160H255 M0 290H160L220 230H300 M1200 70H1055L995 130H880 M1200 100H1085L1025 160H945 M1200 290H1040L980 230H900"/>
+<path d="M25 45V20H180 M1175 45V20H1020 M25 315V340H180 M1175 315V340H1020"/>
+</g>
+<g fill="#ff3449"><circle cx="320" cy="130" r="4"/><circle cx="880" cy="130" r="4"/><circle cx="300" cy="230" r="4"/><circle cx="900" cy="230" r="4"/></g>
+<g opacity=".7" font-family="monospace" font-size="13" fill="#e34b59"><text x="40" y="49">NERO / SYSTEM</text><text x="1160" y="49" text-anchor="end">PROFILE // 01</text><text x="40" y="320">JORDAN</text><text x="1160" y="320" text-anchor="end">BUILD / BREAK / REBUILD</text></g>
+<g font-family="monospace" font-weight="bold" text-anchor="middle">
+<text x="600" y="175" font-size="124" fill="#ff1744" opacity=".5">nEro<animate attributeName="opacity" values="0;.0;.65;0;0" keyTimes="0;.72;.75;.79;1" dur="4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;8 0;0 0;0 0" keyTimes="0;.72;.75;.79;1" dur="4s" repeatCount="indefinite"/></text>
+<text x="600" y="175" font-size="124" fill="#f8f4f5">nEro</text>
+<text x="600" y="218" font-size="19" letter-spacing="3" fill="#ff5868">FULL STACK / WEB SECURITY / CTF</text>
+</g>
+<rect x="330" y="244" width="540" height="2" fill="url(#red)"/>
+<rect x="0" y="-100" width="1200" height="100" fill="url(#scan)"><animate attributeName="y" from="-100" to="360" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="600" cy="274" r="4" fill="#ff3449"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
+<text x="600" y="295" text-anchor="middle" fill="#bd7b83" font-family="monospace" font-size="12" letter-spacing="2">SYSTEM ONLINE</text>
+</g></svg>
