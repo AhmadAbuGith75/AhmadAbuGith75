@@ -258,7 +258,7 @@ Explore my repositories covering Full Stack Development, Web Security, automatio
 
 ### `GitHub Trophies`
 
-![nErO Trophies](https://github-profile-trophy-liard-delta.vercel.app/?username=AhmadAbuGith75&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=5)
+![Trophies](https://github-profile-trophy-kannan.vercel.app/?username=AhmadAbuGith75&theme=radical&no-frame=true&no-bg=true&column=7)
 
 </div>
 
