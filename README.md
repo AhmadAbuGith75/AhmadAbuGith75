@@ -159,15 +159,11 @@ My approach is simple: understand how things work, explore where they fail, and 
 
 ```text
 [01] Web Application Security
-[02] Vulnerability Research
-[03] API Security
-[04] CTF Challenges
-[05] Digital Forensics
-[06] Reverse Engineering
-[07] Binary Exploitation
-[08] Cryptography
-[09] Network Security
-[10] Linux Security
+[02] API Security
+[03] CTF Challenges
+[04] Reverse Engineering
+[05] Cryptography
+
 ```
 
 ### `> Research Interests`
