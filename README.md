@@ -252,13 +252,13 @@ Explore my repositories covering Full Stack Development, Web Security, automatio
 
 ### `Activity Graph`
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AhmadAbuGith75&bg_color=0d0d0d&color=ffffff&line=ff0000&point=ff5555&area=true&hide_border=false&custom_title=nEro%20Contribution%20Activity" />
+![nErO Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AhmadAbuGith75&bg_color=0d0d0d&color=ffffff&line=ff0000&point=ff5555&area=true&hide_border=true&custom_title=nErO%20Contribution%20Activity)
 
 <br/>
 
 ### `GitHub Trophies`
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=AhmadAbuGith75&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=5" />
+![nErO Trophies](https://github-profile-trophy-liard-delta.vercel.app/?username=AhmadAbuGith75&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=5)
 
 </div>
 
